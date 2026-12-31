@@ -1,0 +1,5 @@
+[Iris Shaders](https://modrinth.com/mod/iris) — LGPL-3.0-only
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/IrisShaders/Iris

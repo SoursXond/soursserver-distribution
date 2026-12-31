@@ -1,0 +1,5 @@
+[Another Furniture](https://modrinth.com/mod/another-furniture) — LicenseRef-Custom
+
+Original JAR distributed with permission. Original notices and license terms apply.
+https://github.com/starfish-studios/AnotherFurniture/blob/1.19/LICENSE
+https://github.com/starfish-studios/AnotherFurniture

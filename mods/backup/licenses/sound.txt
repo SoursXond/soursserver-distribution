@@ -1,0 +1,5 @@
+[Sounds](https://modrinth.com/mod/sound) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/IMB11-Mods/JavaEditionMods/tree/main/sounds

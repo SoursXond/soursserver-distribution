@@ -1,0 +1,5 @@
+[Serene Seasons](https://modrinth.com/mod/serene-seasons) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/Glitchfiend/SereneSeasons

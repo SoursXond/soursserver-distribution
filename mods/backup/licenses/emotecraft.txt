@@ -1,0 +1,5 @@
+[Emotecraft](https://modrinth.com/mod/emotecraft) — GPL-3.0-or-later
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/KosmX/emotes

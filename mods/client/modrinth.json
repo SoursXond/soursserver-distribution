@@ -1,0 +1,22 @@
+{
+  "loader": "neoforge",
+  "minecraft": "1.21.1",
+  "mods": {
+    "mezz_config-1.21.1-neoforge-0.6.8-standalone.jar": {
+      "license": "MIT",
+      "mod": "mezzconfig",
+      "sha512": "ed5ff5acf441ae2a9d2ba7ccc59e9394f4cf1e0f14802dd2ea01e9cd60c3cd412039d12f68297b3726eef63a8a85e6f4340bd969dbd1ab7e1ddc7aef88992e6b",
+      "size": 327173,
+      "title": "MezzConfig",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/idpM3DKC/mezz_config-1.21.1-neoforge-0.6.8-standalone.jar",
+      "version": "0.6.8"
+    }
+  },
+  "schema": 2,
+  "system": {
+    "soursprofiles-client.jar": {
+      "sha512": "14301ea2ca3b4e136d4a7c975ad1e3412b1b9a80e4dcf066f33788257741233cf24fe61b61bddb779b5d78aab268edb862e271bfa0ae020b14891e6bff970ac5",
+      "size": 63515
+    }
+  }
+}

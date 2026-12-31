@@ -1,0 +1,319 @@
+{
+  "loader": "neoforge",
+  "minecraft": "1.21.1",
+  "mods": {
+    "Amplified_Nether_26.2_v1.2.16.jar": {
+      "license": "LicenseRef-Stardust-Labs-License",
+      "mod": "amplified_nether",
+      "sha512": "1d778f0df10a97b967dea225b7e30e2699a3cd90682fcc1035eb386c6620a682104ac88a5bc24ea87b61ba8b0098a824008a2a8c4f3d3b42f809666f588f9679",
+      "size": 108430,
+      "title": "Amplified Nether",
+      "url": "https://cdn.modrinth.com/data/wXiGiyGX/versions/agiByWs3/Amplified_Nether_26.2_v1.2.16.jar",
+      "version": "1.2.16"
+    },
+    "ColdSweat-2.4.4.jar": {
+      "license": "GPL-3.0-or-later",
+      "mod": "cold_sweat",
+      "sha512": "0c15037a29301651d644554e55bcba5ce90d71f76d15addd1769e3a823069682ef1efa92338ff880a40d476cd0d7502b9df5743530dc87793949b0a0d62c50ca",
+      "size": 2745202,
+      "title": "Cold Sweat",
+      "url": "https://cdn.modrinth.com/data/uXhSmPjd/versions/UGoodVYD/ColdSweat-2.4.4.jar",
+      "version": "2.4.4"
+    },
+    "Create Encased-1.21.1-1.10.0-fix1.jar": {
+      "license": "MIT",
+      "mod": "createcasing",
+      "sha512": "b6b35dd0c7a8d332f3a5a98404c65c7b95b08c1cb09b18eafae3b7d303c04090fbcf6a2247273c214ef6c263c43524e17ca5bf0f865657495501a07e18174e02",
+      "size": 3383308,
+      "title": "Create Encased",
+      "url": "https://cdn.modrinth.com/data/hSSqdyU1/versions/pld6Eng9/Create%20Encased-1.21.1-1.10.0-fix1.jar",
+      "version": "1.21.1-1.10.0-fix1"
+    },
+    "CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "creativecore",
+      "sha512": "864301fa1229511203fc291e9b683db5af3cb4aa4faed0ef1eb54112491b3c97f9b5006b42d41fb2c169f7fc93ad13459f5079c6ffc73dc4b145ee61b7687997",
+      "size": 1236490,
+      "title": "CreativeCore",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/vRMtFt35/CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar",
+      "version": "2.13.51"
+    },
+    "GlitchCore-neoforge-1.21.1-2.1.0.2.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "glitchcore",
+      "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32",
+      "size": 90717,
+      "title": "GlitchCore",
+      "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "version": "2.1.0.2"
+    },
+    "PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar": {
+      "license": "LGPL-2.1-only",
+      "mod": "playerrevive",
+      "sha512": "9f33feecb73d92a7771b389f684ec5ac762df956dfbe748e8b6c3d839eaa9d60b2476fbe95878ff657d8e4b46e1335c4db16094516e17436dca11c8f073aaf40",
+      "size": 5307768,
+      "title": "PlayerRevive",
+      "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/LS7UoW1b/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar",
+      "version": "2.1.2"
+    },
+    "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "sereneseasons",
+      "sha512": "8d6c2712019da586c9f3a1372f2951173cd5f7a821645ffa03e4448e56f6b277aab0651307e1d4d9e0944cb02d32b2caff581bde912cb21fc6fd7b7d84655b8c",
+      "size": 159206,
+      "title": "Serene Seasons",
+      "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/SPj5bJoM/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "version": "10.1.0.3"
+    },
+    "YungsApi-1.21.1-NeoForge-5.1.9.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "yungsapi",
+      "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
+      "size": 413763,
+      "title": "YUNG's API",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "version": "1.21.1-NeoForge-5.1.9"
+    },
+    "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "betterfortresses",
+      "sha512": "18b461298d3df1215fa3b4d2c0cb2ef1c7ed76701d8a0bb140277b21923e31abd939f0fd9b400c5bd676d739f1cda31c43b4dc753f9187251542223f3424d336",
+      "size": 609639,
+      "title": "YUNG's Better Nether Fortresses",
+      "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "version": "1.21.1-NeoForge-3.1.5"
+    },
+    "another_furniture-neoforge-4.0.3.jar": {
+      "license": "LicenseRef-Custom",
+      "mod": "another_furniture",
+      "sha512": "790a07c354b4e729553150cdc8e7129ca7ab1260d5db5b46ced852edf284789ab69e125071bf78a3214d05c09909bea4a780a5b5b477598af78eca37c4c6c033",
+      "size": 2422436,
+      "title": "Another Furniture",
+      "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/cugGiMKt/another_furniture-neoforge-4.0.3.jar",
+      "version": "4.0.3"
+    },
+    "architectury-13.0.11-neoforge.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "architectury",
+      "sha512": "d9f7c3bb8162577dfb461ffdf04bd6a3563c7586934a0e2a744c14421beffb8286f0d88d4c758317003f20f99fe8072a39b9d675af061e036970d36db36027f0",
+      "size": 584734,
+      "title": "Architectury API",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+      "version": "13.0.11+neoforge"
+    },
+    "betterdays-1.21.1-3.3.6.3-NEOFORGE.jar": {
+      "license": "LGPL-3.0-or-later",
+      "mod": "betterdays",
+      "sha512": "0eb11977abb06a0c36764019a9299347480bfc728233a2df4e968b368487626728d546ade45a2edcb0e620485189e440c22fc7a99671888a86367514551ac78d",
+      "size": 585998,
+      "title": "Better Days",
+      "url": "https://cdn.modrinth.com/data/tPLE214j/versions/Ho93yCC3/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar",
+      "version": "1.21.1-3.3.6.3-NEOFORGE"
+    },
+    "cloth-config-15.0.140-neoforge.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "cloth_config",
+      "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+      "size": 1163890,
+      "title": "Cloth Config API",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+      "version": "15.0.140+neoforge"
+    },
+    "cosycritters-0.3.3+1.21.1-neoforge.jar": {
+      "license": "MIT",
+      "mod": "cosycritters",
+      "sha512": "a55618fee7d50373306d476efa4c71db4b54817ca9600c4d159ddfbaa57e140b0df7549489bd6761b50c4d18dcb25c94b10581adc7ffbc83ffe2b5c26e1b8501",
+      "size": 99302,
+      "title": "Cosy Critters & Creepy Crawlies",
+      "url": "https://cdn.modrinth.com/data/61PI8Hzj/versions/QnJ9WVDV/cosycritters-0.3.3%2B1.21.1-neoforge.jar",
+      "version": "v0.3.3+1.21.1-neoforge"
+    },
+    "create-1.21.1-6.0.10.jar": {
+      "license": "LicenseRef-Create-Mod-License",
+      "mod": "create",
+      "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+      "size": 19123767,
+      "title": "Create",
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+      "version": "6.0.10+mc1.21.1"
+    },
+    "create-aeronautics-bundled-1.21.1-1.3.2.jar": {
+      "license": "LicenseRef-Simulated-Project-License",
+      "mod": "aeronautics_bundled",
+      "sha512": "dc7e8e1148fa442243889ba29412207137e1bb86206e6c92bc0a589f1374a466e93de22bdbf14f753984d86c29308fbbdc0f14a4b9618b14c0ac1666a36b46f5",
+      "size": 33123131,
+      "title": "Create Aeronautics",
+      "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/44pLdPGg/create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "version": "1.3.2+mc1.21.1"
+    },
+    "create-stuff-additions1.21.1_v2.1.4b.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "create_sa",
+      "sha512": "75cd8a0a2f898b3599cb267c26c02691e53f8ca8f6c6c4f16d1a82db8fea4494988f163559cc3a8b471683d5b52353ba065def8846a7ff2073bddf42e68b5e7d",
+      "size": 1347181,
+      "title": "Create Stuff 'N Additions",
+      "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/gMWQ1LX9/create-stuff-additions1.21.1_v2.1.4b.jar",
+      "version": "2.1.4.b"
+    },
+    "create_things_and_misc-4.1.1-neoforge-1.21.1.jar": {
+      "license": "CC-BY-ND-4.0",
+      "mod": "create_things_and_misc",
+      "sha512": "3e4530d97403cd8efabd3ac0dddfc2360b3c94b0cfc061ed36546a56d8857d1a4d95094c92087387c87904e117d3c05fd415d0f0062b9e3f83de7c663efb87b8",
+      "size": 1055815,
+      "title": "Create: Misc and Things",
+      "url": "https://cdn.modrinth.com/data/uWrs8XlB/versions/zfExofVB/create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
+      "version": "4.1.1"
+    },
+    "createframed-1.21.1-1.8.2.jar": {
+      "license": "MIT",
+      "mod": "createframed",
+      "sha512": "38a3ad408a563543ebee89da2e3dd624188864d42d2d208ac695f2fc2240f6a3c26746ec516aa4b1e0ff45ced8de97317328dbae594bb18f914003680bceaf00",
+      "size": 2871366,
+      "title": "Create: Framed",
+      "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/yioQUGiO/createframed-1.21.1-1.8.2.jar",
+      "version": "1.8.2+1.21.1"
+    },
+    "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar": {
+      "license": "GPL-3.0-or-later",
+      "mod": "emotecraft",
+      "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+      "size": 861829,
+      "title": "Emotecraft",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "version": "2.4.12+1.21.1-forge"
+    },
+    "formations-1.0.4-neoforge-mc1.21.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "formations",
+      "sha512": "09fd3bcb9b7d63f18a89693e4bd84548fa15761a60214e3e2f010c680c06914e92794661d1887746c9b4dfa1907d21533738ecda8557abf5801774f4875fc77f",
+      "size": 287525,
+      "title": "Formations (Structure Library)",
+      "url": "https://cdn.modrinth.com/data/tPe4xnPd/versions/ybUmDE8h/formations-1.0.4-neoforge-mc1.21.jar",
+      "version": "1.0.4-neoforge-mc1.21"
+    },
+    "formationsnether-1.0.5b-mc1.21+.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "formationsnether",
+      "sha512": "4f551944809f6efdf0c09eea78b8b7dcfaba75fea2b07aa84598eab961260984524c2bb7abca9778e878378d3d6f3883448e49f04230966fe32b9a60065fa88f",
+      "size": 330916,
+      "title": "Formations Nether",
+      "url": "https://cdn.modrinth.com/data/cGvQGRls/versions/Z3DsEJun/formationsnether-1.0.5b-mc1.21%2B.jar",
+      "version": "1.0.5b-mc1.21+"
+    },
+    "friendsandfoes-neoforge-5.0.4+mc1.21.1.jar": {
+      "license": "CC-BY-NC-ND-4.0",
+      "mod": "friendsandfoes",
+      "sha512": "fcd2d45fb98b9baef8e6ff651dab0a52d8519fb472c01fb94a9e95147dfb37dff676afb61600e28523a9d65d01a4e58d9f5362964aa6c9f839a97530d4359be0",
+      "size": 5280741,
+      "title": "Friends&Foes (Forge/NeoForge)",
+      "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/GFgkK01z/friendsandfoes-neoforge-5.0.4%2Bmc1.21.1.jar",
+      "version": "neoforge-5.0.4+mc1.21.1"
+    },
+    "immersive_melodies-neoforge-0.8.2+1.21.1.jar": {
+      "license": "GPL-3.0-only",
+      "mod": "immersive_melodies",
+      "sha512": "7a9135160799896d3343493500ca51ba652dfcb46305e37bbcde50e8f3ac82585cdd1a5575adcf82d38e9bf1832b60a49bc5b3e1ff6e65aee1df6e08d7806a4c",
+      "size": 5570070,
+      "title": "Immersive Melodies",
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/5Lld5obZ/immersive_melodies-neoforge-0.8.2%2B1.21.1.jar",
+      "version": "0.8.2+1.21.1"
+    },
+    "letsdo-bakery-neoforge-2.1.11.jar": {
+      "license": "LicenseRef-Custom",
+      "mod": "bakery",
+      "sha512": "ab849ab847e0eeb34002f6f2207f4898f43af29a2cc228443457d87c2a4625944241540783c038b70dab53ab8a08aecce2d3e0973d887688a87744748c581cb2",
+      "size": 1649471,
+      "title": "[Let's Do] Bakery - Farm&Charm Compat",
+      "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/4pEnkp1M/letsdo-bakery-neoforge-2.1.11.jar",
+      "version": "2.1.11"
+    },
+    "letsdo-farm_and_charm-neoforge-1.1.29.jar": {
+      "license": "LicenseRef-Custom",
+      "mod": "farm_and_charm",
+      "sha512": "b9ac57d7fd0056310603f926dcdf5dfe5821d6bd0a573ab7f626d57b32e273e5a24d30a789f028afe90674cee18107d7a99097871484f4d98f50bb54aa0e595c",
+      "size": 3414667,
+      "title": "[Let's Do] Farm & Charm",
+      "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/2eW1JdC8/letsdo-farm_and_charm-neoforge-1.1.29.jar",
+      "version": "1.1.29"
+    },
+    "letsdo-lilis_lucky_lures-neoforge-1.1.5.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "lilis_lucky_lures",
+      "sha512": "8efab457454060db90ff37daa35986a0567927d8b93e365302098329f155736176690d4099e07ab57c85175f31ef808f52fed610edd7e66779d1b77ea40958fa",
+      "size": 512427,
+      "title": "[Let's Do] Lili's Lucky Lures",
+      "url": "https://cdn.modrinth.com/data/DMDVFZSF/versions/RTFJOHAV/letsdo-lilis_lucky_lures-neoforge-1.1.5.jar",
+      "version": "1.1.5"
+    },
+    "mru-1.0.41%2B1.21.1-neoforge.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "mru",
+      "sha512": "463127834c3c0e6f4a849849640be66e5ba666bd9e00121dbd390dc368b55efc9bfd2155ba58817cc88ce0138687970e3ef2ab84273566890b15b4b4a70c6199",
+      "size": 151764,
+      "title": "MRU",
+      "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar",
+      "version": "1.0.41+1.21.1-neoforge"
+    },
+    "realmrpg_skeletons-1.1.0-neoforge-1.21.1.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "realmrpg_skeletons",
+      "sha512": "92c1ae32f93102251503f223a7780636c84e142a0de52cbd5aa62eadf39d452b0270b57166d429e8f00f9693c45e3b81d42598d0b0a3859f88ae15324784c286",
+      "size": 645589,
+      "title": "Realm RPG: Fallen Adventurers",
+      "url": "https://cdn.modrinth.com/data/tu54PMAb/versions/x1Blh0Gt/realmrpg_skeletons-1.1.0-neoforge-1.21.1.jar",
+      "version": "1.1.0"
+    },
+    "repurposed_structures-7.5.22+1.21.1-neoforge.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "repurposed_structures",
+      "sha512": "cb6d22bc8d426aefda37ba63dcd0346db342157500e86782ebf142d09cc81970d4745b81b760a639e5734f91d9f3275d6430d4a8c54dfd8256e732ea682e8bd2",
+      "size": 8246760,
+      "title": "Repurposed Structures - Neoforge/Forge",
+      "url": "https://cdn.modrinth.com/data/QDNS5oAT/versions/8duZuWci/repurposed_structures-7.5.22%2B1.21.1-neoforge.jar",
+      "version": "7.5.22+1.21.1-neoforge"
+    },
+    "resourcefullib-neoforge-1.21-3.0.12.jar": {
+      "license": "MIT",
+      "mod": "resourcefullib",
+      "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+      "size": 484332,
+      "title": "Resourceful Lib",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "version": "3.0.12"
+    },
+    "sable-neoforge-1.21.1-2.0.6.jar": {
+      "license": "LicenseRef-PolyForm-Shield-License-1.0.0",
+      "mod": "sable",
+      "sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
+      "size": 12986135,
+      "title": "Sable",
+      "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+      "version": "2.0.6+mc1.21.1"
+    },
+    "seasonal_lets_do-neoforge-1.5.0+1.21.jar": {
+      "license": "Apache-2.0",
+      "mod": "seasonal_lets_do",
+      "sha512": "c38e79ab9b191dbf71e3377f349fc2303971a6629e6a3cc5cd2691820dfa011596876c293651ac62a4ca5ed9655dfcb7da56e620f60fc3c13a2f9cd5946920d9",
+      "size": 32886,
+      "title": "Seasonal Let's Do",
+      "url": "https://cdn.modrinth.com/data/yFIPn94r/versions/yptLMknL/seasonal_lets_do-neoforge-1.5.0%2B1.21.jar",
+      "version": "1.5.0+1.21"
+    },
+    "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar": {
+      "license": "LGPL-3.0-or-later",
+      "mod": "yet_another_config_lib_v3",
+      "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+      "size": 1118651,
+      "title": "YetAnotherConfigLib (YACL)",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "version": "3.8.2+1.21.1-neoforge"
+    }
+  },
+  "schema": 2,
+  "system": {
+    "sourshub.jar": {
+      "sha512": "f79e411d57b76404d770290944992a93501a2a8e2856d3a5926002c833778b59a47a44a1b83014c272384c00fb9bc1e0f3bb8a6d318f66bed848b3339424a771",
+      "size": 625956
+    }
+  }
+}

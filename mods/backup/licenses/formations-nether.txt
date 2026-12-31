@@ -1,0 +1,5 @@
+[Formations Nether](https://modrinth.com/mod/formations-nether) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/SuperMartijn642/FormationsNether

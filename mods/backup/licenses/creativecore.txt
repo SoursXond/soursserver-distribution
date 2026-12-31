@@ -1,0 +1,5 @@
+[CreativeCore](https://modrinth.com/mod/creativecore) — LGPL-3.0-only
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/CreativeMD/CreativeCore

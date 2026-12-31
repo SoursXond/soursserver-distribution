@@ -1,0 +1,98 @@
+{
+  "loader": "neoforge",
+  "minecraft": "1.21.1",
+  "mods": {
+    "MouseTweaks-neoforge-mc1.21-2.26.1.jar": {
+      "license": "BSD-3-Clause",
+      "mod": "mousetweaks",
+      "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+      "size": 73938,
+      "title": "Mouse Tweaks",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "version": "1.21-2.26.1-neoforge"
+    },
+    "appleskin-neoforge-mc1.21-3.0.8.jar": {
+      "license": "Unlicense",
+      "mod": "appleskin",
+      "sha512": "f47c7228cb06693f118abfbd545c2cbacbe3ac4c779281d4464380dc4310de8a47e1ba73df3c7c6b8b670cca6ef49d9c14ccb93ba5a6705da9e3cf651eb63486",
+      "size": 75595,
+      "title": "AppleSkin",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/8X2x5cPC/appleskin-neoforge-mc1.21-3.0.8.jar",
+      "version": "3.0.8+mc1.21"
+    },
+    "ferritecore-7.0.3-neoforge.jar": {
+      "license": "MIT",
+      "mod": "ferritecore",
+      "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+      "size": 121559,
+      "title": "FerriteCore",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+      "version": "7.0.3-neoforge"
+    },
+    "iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar": {
+      "license": "LGPL-3.0-only",
+      "mod": "iris",
+      "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
+      "size": 2540723,
+      "title": "Iris Shaders",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "version": "1.8.14-beta.1+1.21.1-neoforge"
+    },
+    "jei-1.21.1-neoforge-19.69.0.457.jar": {
+      "license": "MIT",
+      "mod": "jei",
+      "sha512": "1d8d51f845e68066f48efd4f88dd51d7c1616d314524dc15ffa286ab9930c9cca01cfd25914ab1e0e4e8a2e9d135f5c42ee2c6e77d6ed372c836c4d342c6631f",
+      "size": 7350892,
+      "title": "Just Enough Items (JEI)",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/rsnYBmN3/jei-1.21.1-neoforge-19.69.0.457.jar",
+      "version": "19.69.0.457"
+    },
+    "notenoughanimations-neoforge-1.12.6-mc1.21.1.jar": {
+      "license": "LicenseRef-tr7zw-Protective-License",
+      "mod": "notenoughanimations",
+      "sha512": "2b392f770cac669abcc796e836fc86579e29c1c70174f773fadbb747d8a49763fefd938835aeef8681a384aee9a7b6a8fa4684aaa1961159ccddea680e936acd",
+      "size": 1866035,
+      "title": "Not Enough Animations",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/VCuMsK45/notenoughanimations-neoforge-1.12.6-mc1.21.1.jar",
+      "version": "1.12.6"
+    },
+    "particlerain-4.0.2+1.21.1-neoforge.jar": {
+      "license": "MIT",
+      "mod": "particlerain",
+      "sha512": "dc5fd6224dbd58079d9c82ef318ba2b945e5aa58f3476daea371ca86bb9ce976db5f4893a7093a990c0c1a8ddb7716089b24cced176f30cb253c2696b0cfd5b2",
+      "size": 623257,
+      "title": "Particle Rain",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/RxfaR4ud/particlerain-4.0.2%2B1.21.1-neoforge.jar",
+      "version": "v4.0.2+1.21.1-neoforge"
+    },
+    "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar": {
+      "license": "LicenseRef-tr7zw-Protective-License",
+      "mod": "skinlayers3d",
+      "sha512": "541d39edf2781676d9777e3c4a18f179f0b0c04f3ea10d279154996b165e02ae5431100f74f95125ba6df2d7f78aacb9353a02e0c2a436b878e7393788cb0a6b",
+      "size": 1905514,
+      "title": "3D Skin Layers",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "version": "1.11.4"
+    },
+    "sodium-neoforge-0.8.13%2Bmc1.21.1.jar": {
+      "license": "LicenseRef-Polyform-Shield-1.0.0",
+      "mod": "sodium",
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+      "size": 1292934,
+      "title": "Sodium",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "version": "mc1.21.1-0.8.13-neoforge"
+    },
+    "sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar": {
+      "license": "LicenseRef-All-Rights-Reserved",
+      "mod": "sounds",
+      "sha512": "0dbfe1cd74be45241c5e95354e6466af10cb50ce780d87672337bd4de03fa708dc56eb013040bb2a02a941cf19b2b282385c6a5305695a4de3534627c645f053",
+      "size": 8732437,
+      "title": "Sounds",
+      "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar",
+      "version": "2.4.22+lts+1.21.1-neoforge"
+    }
+  },
+  "schema": 2,
+  "system": {}
+}

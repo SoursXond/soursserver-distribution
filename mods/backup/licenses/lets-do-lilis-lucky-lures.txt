@@ -1,0 +1,5 @@
+[[Let's Do] Lili's Lucky Lures](https://modrinth.com/mod/lets-do-lilis-lucky-lures) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/Let-s-Do-Collection/LilisLuckyLures

@@ -1,0 +1,5 @@
+[Create Stuff 'N Additions](https://modrinth.com/mod/create-stuff-additions) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/furti-two/create-stuff-n-additions.git

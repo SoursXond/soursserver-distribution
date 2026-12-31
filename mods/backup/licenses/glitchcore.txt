@@ -1,0 +1,5 @@
+[GlitchCore](https://modrinth.com/mod/glitchcore) — LicenseRef-All-Rights-Reserved
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/Glitchfiend/GlitchCore

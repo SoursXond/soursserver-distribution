@@ -1,0 +1,5 @@
+[Cold Sweat](https://modrinth.com/mod/cold-sweat) — GPL-3.0-or-later
+
+Original JAR distributed with permission. Original notices and license terms apply.
+
+https://github.com/Momo-Softworks/Cold-Sweat

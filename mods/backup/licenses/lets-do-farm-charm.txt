@@ -1,0 +1,5 @@
+[[Let's Do] Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) — LicenseRef-Custom
+
+Original JAR distributed with permission. Original notices and license terms apply.
+https://github.com/satisfyu/FarmAndCharm/blob/main/License
+https://github.com/Let-s-Do-Collection/FarmAndCharm

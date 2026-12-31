@@ -1,0 +1,5 @@
+[[Let's Do] Bakery - Farm&Charm Compat](https://modrinth.com/mod/lets-do-bakery-farmcharm-compat) — LicenseRef-Custom
+
+Original JAR distributed with permission. Original notices and license terms apply.
+https://github.com/satisfyu/Bakery/blob/1.20.1/License
+https://github.com/Let-s-Do-Collection/Bakery
