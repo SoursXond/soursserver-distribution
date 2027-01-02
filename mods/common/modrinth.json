@@ -299,6 +299,14 @@
       "url": "https://cdn.modrinth.com/data/yFIPn94r/versions/yptLMknL/seasonal_lets_do-neoforge-1.5.0%2B1.21.jar",
       "version": "1.5.0+1.21"
     },
+    "voicechat-neoforge-1.21.1-2.6.22.jar": {
+      "mod": "voicechat",
+      "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+      "size": 4918442,
+      "title": "Simple Voice Chat",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "version": "neoforge-1.21.1-2.6.22"
+    },
     "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar": {
       "license": "LGPL-3.0-or-later",
       "mod": "yet_another_config_lib_v3",
